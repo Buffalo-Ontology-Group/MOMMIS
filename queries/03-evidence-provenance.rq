@@ -1,0 +1,7 @@
+PREFIX mvp: <https://w3id.org/mommis/mvp/>
+SELECT ?assertion ?source ?location ?originalDocument ?originalExtraction ?origin ?status WHERE {
+ ?assertion a mvp:EvidenceAssertion; mvp:source ?source; mvp:sourceLocation ?location;
+ mvp:origin ?origin; mvp:reviewStatus ?status.
+ OPTIONAL { ?assertion mvp:original_sources ?originalDocument. }
+ OPTIONAL { ?assertion mvp:originalExtraction ?originalExtraction. }
+} ORDER BY ?assertion ?originalDocument
