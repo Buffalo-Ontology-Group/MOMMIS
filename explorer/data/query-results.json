@@ -62,12 +62,12 @@
       ],
       [
         "https://w3id.org/mommis/mvp/C5109",
-        "The imported excerpt reports decreased total and \u03b2-lactoglobulin-specific serum IgE after four weeks of 2\u2032-FL supplementation.",
-        "Not specified / review",
-        "2\u2032-FL supplementation for four weeks",
-        "Not stated in the selected excerpt",
-        "See original record",
-        "Unreviewed / laboratory",
+        "Mouse model: the imported 2\u2032-FL finding concerns serum total and \u03b2-lactoglobulin-specific IgE. The cited study used allergen-sensitized mice; this is not evidence of an infant outcome.",
+        "Mouse",
+        "Oral 2\u2032-FL supplementation in allergen-sensitized mice",
+        "\u03b2-lactoglobulin-sensitized mouse control; exact contrast for the imported finding not adjudicated",
+        "Controlled animal experiment",
+        "Immune biomarker",
         "Imported extraction \u2014 unverified"
       ],
       [
@@ -92,7 +92,7 @@
       ],
       [
         "https://w3id.org/mommis/mvp/CL001",
-        "Weight gain was noninferior with HMO-containing extensively hydrolyzed formula. Both formulas controlled symptoms; this does not establish an additional allergy-treatment effect of HMOs.",
+        "The 2\u2032-FL + LNnT formula was noninferior to the comparison formula for daily weight gain at four months. Symptom scores (CoMiSS) fell in both groups, with no significant between-group difference. The trial did not establish allergy resolution or an HMO-specific treatment effect.",
         "Human infant",
         "EHF containing 2\u2032-FL + LNnT, with lower protein content",
         "EHF without HMOs; protein 2.47 vs 2.20 g/100 kcal in test formula",
@@ -184,165 +184,185 @@
   },
   {
     "id": "03-evidence-provenance",
-    "query": "PREFIX mvp: <https://w3id.org/mommis/mvp/>\nSELECT ?assertion ?document ?source ?location ?origin ?status WHERE {\n ?assertion a mvp:EvidenceAssertion; mvp:source ?source; mvp:sourceLocation ?location;\n mvp:origin ?origin; mvp:reviewStatus ?status.\n OPTIONAL { ?assertion mvp:original_sources ?filename. }\n BIND(COALESCE(?filename, STR(?source)) AS ?document)\n} ORDER BY ?assertion\n",
+    "query": "PREFIX mvp: <https://w3id.org/mommis/mvp/>\nSELECT ?assertion ?source ?location ?originalDocument ?originalExtraction ?origin ?status WHERE {\n ?assertion a mvp:EvidenceAssertion; mvp:source ?source; mvp:sourceLocation ?location;\n mvp:origin ?origin; mvp:reviewStatus ?status.\n OPTIONAL { ?assertion mvp:original_sources ?originalDocument. }\n OPTIONAL { ?assertion mvp:originalExtraction ?originalExtraction. }\n} ORDER BY ?assertion ?originalDocument\n",
     "columns": [
       "assertion",
-      "document",
       "source",
       "location",
+      "originalDocument",
+      "originalExtraction",
       "origin",
       "status"
     ],
     "rows": [
       [
         "https://w3id.org/mommis/mvp/C0724",
-        "S/Schalich et al. 2024 - A human milk oligosaccharide prevents intestinal inflammation in adulthood via modulating gut microbial metabolism.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 2",
+        "S/Schalich et al. 2024 - A human milk oligosaccharide prevents intestinal inflammation in adulthood via modulating gut microbial metabolism.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 724",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C1002",
-        "S/Schalich et al. 2024 - A human milk oligosaccharide prevents intestinal inflammation in adulthood via modulating gut microbial metabolism.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 13",
+        "S/Schalich et al. 2024 - A human milk oligosaccharide prevents intestinal inflammation in adulthood via modulating gut microbial metabolism.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 1002",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C1816",
-        "K/Kirmiz et al. 2018 - Milk Glycans and Their Interaction with the Infant-Gut Microbiota.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 6-7",
+        "K/Kirmiz et al. 2018 - Milk Glycans and Their Interaction with the Infant-Gut Microbiota.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 1816",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C4121",
-        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 5-6",
+        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 4121",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C5109",
+        "https://doi.org/10.1016/j.jff.2020.103993",
+        "Primary article: abstract and study design; Rousseaux et al. (2021), p. 14, reference 131 traces the imported excerpt",
         "R/Rousseaux et al. 2021 - Human Milk Oligosaccharides - Their Effects on the Host and Their Potential as Therapeutic Agents.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
-        "Imported page reference(s): 14",
         "PR #2 corpus edge 5109",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C5321",
-        "D/Dinleyici et al. - Functional effects of human milk oligosaccharides (HMOs).pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 14-15",
+        "D/Dinleyici et al. - Functional effects of human milk oligosaccharides (HMOs).pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 5321",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/C5653",
-        "C/Corona et al. 2021 - Human Milk Oligosaccharides - A Comprehensive Review towards Metabolomics.pdf",
         "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "Imported page reference(s): 5-6",
+        "C/Corona et al. 2021 - Human Milk Oligosaccharides - A Comprehensive Review towards Metabolomics.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 corpus edge 5653",
         "Imported extraction \u2014 unverified"
       ],
       [
         "https://w3id.org/mommis/mvp/CL001",
         "https://doi.org/10.3390/nu14030530",
-        "https://doi.org/10.3390/nu14030530",
-        "Methods 2.1\u20132.4; Results; Discussion limitations; funding declaration",
+        "Methods \u00a7\u00a72.1\u20132.4; Results \u00a7\u00a73.1 and 3.4; Discussion limitations; funding declaration",
+        "",
+        "",
         "Targeted external primary-study search after PR #2 gap review",
         "Full-text claim checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL002",
-        "R/Rousseaux et al. 2021 - Human Milk Oligosaccharides - Their Effects on the Host and Their Potential as Therapeutic Agents.pdf",
         "https://doi.org/10.1016/j.jaci.2016.08.031",
         "Main text: cohort, Figure 1 and multiple-comparison-adjusted analysis",
+        "R/Rousseaux et al. 2021 - Human Milk Oligosaccharides - Their Effects on the Host and Their Potential as Therapeutic Agents.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 2104; primary source checked separately",
         "Full-text claim checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL003",
-        "T/Tobias et al. 2022 - Bifidobacteriumlongum subsp. infantis EVC001 Admini ... cidence of Necrotizing Enterocolitis in Very Low Birth Weight Infants.pdf",
         "https://doi.org/10.1016/j.jpeds.2021.12.070",
         "Primary abstract Results and Figure 1 study design",
+        "T/Tobias et al. 2022 - Bifidobacteriumlongum subsp. infantis EVC001 Admini ... cidence of Necrotizing Enterocolitis in Very Low Birth Weight Infants.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 2485; primary source checked separately",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL004",
         "https://pubmed.ncbi.nlm.nih.gov/24249817/",
-        "https://pubmed.ncbi.nlm.nih.gov/24249817/",
         "Primary abstract Methods and Results",
+        "",
+        "",
         "Targeted external primary-study search after PR #2 gap review",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL005",
         "https://doi.org/10.1016/j.cell.2021.05.030",
-        "https://doi.org/10.1016/j.cell.2021.05.030",
         "Primary abstract and conflict-of-interest declaration",
+        "",
+        "",
         "Henrick filename present in PR #2; suspect imported attribution, so claim re-extracted from primary abstract",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL006",
-        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
         "https://doi.org/10.1136/gutjnl-2016-312819",
         "Primary abstract Design and Results",
+        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 49; primary source checked separately",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL006",
-        "C/Carr et al. 2021 - Role of Human Milk Bioactives on Infants' Gut and Immune Health.pdf",
         "https://doi.org/10.1136/gutjnl-2016-312819",
         "Primary abstract Design and Results",
+        "C/Carr et al. 2021 - Role of Human Milk Bioactives on Infants' Gut and Immune Health.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 49; primary source checked separately",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL007",
-        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
         "https://pubmed.ncbi.nlm.nih.gov/27609061/",
         "Primary abstract and figure descriptions",
+        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 4121; primary source checked separately",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/CL008",
-        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
         "https://doi.org/10.1017/S0007114516002646",
         "Primary publisher abstract",
+        "B/Bode 2018 - Human Milk Oligosaccharides in the Prevention of Necrotizing ... rney From in vitro and in vivo Models to Mother-Infant Cohort Studies.pdf",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/knowledge-graph/source/original.html",
         "PR #2 edge 4121; primary source checked separately",
         "Abstract checked"
       ],
       [
         "https://w3id.org/mommis/mvp/E001",
         "https://doi.org/10.1038/s41598-019-43780-9",
-        "https://doi.org/10.1038/s41598-019-43780-9",
         "Results and Figure 2A\u2013B; Methods: Growth curves (1% w/v substrate in 5 mL mBM58).",
+        "",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/data/pilot.json",
         "PR #2 pilot record E001",
         "Draft extraction"
       ],
       [
         "https://w3id.org/mommis/mvp/E002",
         "https://doi.org/10.1038/s41598-019-43780-9",
-        "https://doi.org/10.1038/s41598-019-43780-9",
         "Discussion: metabolite-analysis findings; Figure 1 context",
+        "",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/data/pilot.json",
         "PR #2 pilot record E002",
         "Draft extraction"
       ],
       [
         "https://w3id.org/mommis/mvp/E003",
         "https://doi.org/10.1128/msystems.00392-26",
-        "https://doi.org/10.1128/msystems.00392-26",
         "PDF page 3: B. infantis shapes spleen and MLN immune cell composition; Figure 3; Figure 1 study design",
+        "",
+        "https://github.com/Buffalo-Ontology-Group/MOMMIS/blob/55097946fe0c3e63f81f8854167e3f1f45382ac6/explorer/data/pilot.json",
         "PR #2 pilot record E003",
         "Draft extraction"
       ]

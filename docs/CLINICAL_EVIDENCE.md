@@ -14,7 +14,7 @@ Gaps motivating external searches: infant CMPA randomized formula outcomes, rand
 
 | Record | Study | Appropriate interpretation |
 |---|---|---|
-| CL001 | Vandenplas 2022 | EHF + 2′-FL/LNnT supported growth in physician-diagnosed CMPA; does not prove HMO-induced tolerance or cure. |
+| CL001 | Vandenplas 2022 | Growth at four months was noninferior with EHF + 2′-FL/LNnT. CoMiSS fell in both groups without a significant between-group difference; neither result establishes allergy resolution. |
 | CL002 | Seppo 2017 | Milk LNFP III associated with challenge-confirmed CMA; not a 2′-FL intervention. |
 | CL003 | Tobias 2022 | EVC001 associated with lower NEC in historical cohorts; confounding remains. |
 | CL004 | Jacobs 2013 / ProPrems | Randomized three-species combination reduced NEC; cannot isolate B. infantis. Primary sepsis endpoint was null. |
@@ -30,7 +30,7 @@ Each source URL, comparator, population, endpoint, dose uncertainty, review dept
 1. Model disease occurrence, clinical severity, symptom scores and immune biomarkers as distinct measured endpoints. Which reused disease terms and outcome patterns fit MOMMIS best?
 2. Keep EVC001, Bi-26, ATCC 15697 and the ProPrems combination distinct. Do not infer a continuous 2′-FL → any B. infantis → disease-prevention chain.
 3. Adjudicate CL003 and CL005 first: verify full Methods, sample sizes, dose, timing, analysis populations, funding and conflicts; then curate one immune biomarker at a time.
-4. Resolve original Henrick filename/content mismatch before accepting its corpus edges. Trace C5109 to the primary mouse allergy experiment; do not present that old excerpt as infant evidence.
+4. Resolve original Henrick filename/content mismatch before accepting its corpus edges. C5109 is now traced to [Liu et al. (2020)](https://doi.org/10.1016/j.jff.2020.103993) via Rousseaux et al., reference 131, and labeled as a mouse IgE biomarker record. Adjudicate dose, timing and treatment-arm results before promoting the imported finding.
 5. Check interventions for adverse events and broader trial evidence before making clinical recommendations. Expand the clinical shortlist only after these eight are reviewed.
 
 The evidence is reified in RDF: records report study-specific endpoints. The OWL mapping remains provisional and no universal prevention assertions are generated. Query 2 now includes clinical outcomes and study design/type. Original E001 dose correction is carried forward from the local v3 follow-up; PR #4 itself is unchanged.
